@@ -1,0 +1,1 @@
+#define NO_CODE NULL
